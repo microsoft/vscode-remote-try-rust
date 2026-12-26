@@ -18,9 +18,9 @@ RUN echo "deb https://deb.debian.org/debian trixie-backports main" > /etc/apt/so
     && check_min_version imagemagick 8:7.1.1.43+dfsg1-1+deb13u15 \
     && check_min_version libzstd1 1.5.7+dfsg-1+deb13u1 \
     && check_min_version libkrb5-3 1.21.3-5+deb13u2 \
-    && check_min_version curl 8.21.0~rc3-1 \
-    && check_min_version libcurl3t64-gnutls 8.21.0~rc3-1 \
-    && check_min_version libcurl4-openssl-dev 8.21.0~rc3-1 \
-    && check_min_version libcurl4t64 8.21.0~rc3-1 \
+    && check_min_version curl 8.23.0 \
+    && check_min_version libcurl4-gnutls 8.23.0 \
+    && check_min_version libcurl4-openssl-dev 8.23.0 \
+    && check_min_version libcurl4t64 8.23.0 \
     && apt-get clean \
     && rm -rf /var/lib/apt/lists/*
