@@ -44,7 +44,8 @@ Follow these steps to open this sample in a container using the VS Code Dev Cont
 This sample uses the stable Rust toolchain on Debian 13 (Trixie) and the Rust 2024 edition.
 The container build applies current Debian security updates and installs curl and libcurl from the
 official Trixie backports repository. Use **Dev Containers: Rebuild Container Without Cache** to
-refresh these packages. The base image is pinned by digest and updated weekly by Dependabot.
+refresh these packages. The base image is pinned by digest; Dependabot checks weekly and opens a
+pull request when an update is available.
 Run `cargo test --locked` and `cargo clippy --locked -- -D warnings` to check the project, then
 `cargo run --locked` to run it. The continuous integration workflow runs these checks inside the
 same Dev Container.
