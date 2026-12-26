@@ -42,7 +42,8 @@ Follow these steps to open this sample in a container using the VS Code Dev Cont
 ### Toolchain
 
 This sample uses the stable Rust toolchain on Debian 13 (Trixie) and the Rust 2024 edition.
-Run `cargo test` and `cargo clippy -- -D warnings` to check the project, then `cargo run` to run it.
+Run `cargo test --locked` and `cargo clippy --locked -- -D warnings` to check the project, then
+`cargo run --locked` to run it.
 
 Once you have this sample opened, you'll be able to work with it like you would locally.
 
@@ -65,11 +66,10 @@ Some things to try:
 1. **Install the GitHub CLI using a Dev Container Feature:**
    - Press <kbd>F1</kbd> and select the **Dev Containers: Configure Container Features...** or **Codespaces: Configure Container Features...** command.
    - Type "github" in the text box at the top.
-   - Check the check box next to "GitHub CLI" (published by devcontainers) 
+   - Check the check box next to "GitHub CLI" (published by devcontainers)
    - Click OK
    - Press <kbd>F1</kbd> and select the **Dev Containers: Rebuild Container** or **Codespaces: Rebuild Container** command so the modifications are picked up.
 
- 
 ## Contributing
 
 This project welcomes contributions and suggestions. Most contributions require you to agree to a
