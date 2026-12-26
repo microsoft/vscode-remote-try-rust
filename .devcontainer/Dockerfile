@@ -9,6 +9,10 @@ RUN echo "deb https://deb.debian.org/debian trixie-backports main" > /etc/apt/so
         libcurl4-openssl-dev \
         libcurl4t64 \
     && check_min_version() { \
+        if [ "$(dpkg-query -W -f='${db:Status-Status}' "$1" 2>/dev/null)" != "installed" ]; then \
+            echo "$1 is not installed" >&2; \
+            exit 1; \
+        fi; \
         installed_version="$(dpkg-query -W -f='${Version}' "$1")"; \
         dpkg --compare-versions "${installed_version}" ge "$2" \
             || { echo "$1 ${installed_version} is older than required version $2" >&2; exit 1; }; \
