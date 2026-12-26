@@ -48,8 +48,7 @@ locally, or **Codespaces: Full Rebuild Container** in Codespaces, to refresh the
 base image is pinned by digest; Dependabot checks weekly and opens a pull request when an update is
 available.
 Run `cargo test --locked` and `cargo clippy --locked -- -D warnings` to check the project, then
-`cargo run --locked` to run it. The continuous integration workflow runs these checks inside the
-same Dev Container.
+`cargo run --locked` to run it.
 
 Once you have this sample opened, you'll be able to work with it like you would locally.
 
