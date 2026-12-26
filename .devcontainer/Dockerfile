@@ -1,7 +1,7 @@
 FROM mcr.microsoft.com/devcontainers/rust:2-1-trixie
 
 RUN echo "deb https://deb.debian.org/debian trixie-backports main" > /etc/apt/sources.list.d/trixie-backports.list \
-    && apt-get update \
+    && apt-get update -o APT::Update::Error-Mode=any \
     && DEBIAN_FRONTEND=noninteractive apt-get dist-upgrade -y \
     && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends -t trixie-backports \
         curl \
