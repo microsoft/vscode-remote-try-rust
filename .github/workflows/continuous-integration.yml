@@ -27,4 +27,5 @@ jobs:
             cargo --version
             cargo test --locked
             cargo clippy --locked -- -D warnings
-            test "$(cargo run --quiet --locked)" = "Hello, VS Code Remote - Containers!"
+            output="$(cargo run --quiet --locked)"
+            test "$output" = "Hello, VS Code Remote - Containers!"
