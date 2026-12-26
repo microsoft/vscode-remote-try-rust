@@ -45,7 +45,9 @@ This sample uses the stable Rust toolchain on Debian 13 (Trixie) and the Rust 20
 The container build applies current Debian security updates and installs curl and libcurl from the
 official Trixie backports repository. Use **Dev Containers: Rebuild Container Without Cache** to
 refresh these packages.
-Run `cargo test` and `cargo clippy -- -D warnings` to check the project, then `cargo run` to run it.
+Run `cargo test --locked` and `cargo clippy --locked -- -D warnings` to check the project, then
+`cargo run --locked` to run it. The continuous integration workflow runs these checks inside the
+same Dev Container.
 
 Once you have this sample opened, you'll be able to work with it like you would locally.
 
